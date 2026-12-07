@@ -357,7 +357,7 @@ template <class X> struct is_simple_type
 template <class X, class Y>
 inline std::enable_if_t<!is_simple_type<Y>::value,
                         typename cast_retty<X, const Y>::ret_type>
-cast(const Y &Val)
+       cast(const Y &Val)
 {
     assert(SVFUtil::isa<X>(Val) && "cast<Ty>() argument of incompatible type!");
     return cast_convert_val<
