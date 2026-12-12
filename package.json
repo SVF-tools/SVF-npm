@@ -1,6 +1,6 @@
 {
   "name": "svf-lib",
-  "version": "1.0.2929",
+  "version": "1.0.2930",
   "description": "SVF's npm support",
   "main": "index.js",
   "scripts": {
